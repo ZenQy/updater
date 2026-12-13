@@ -17,6 +17,11 @@ pub struct App {
     /// 当前版本号
     #[serde(default)]
     pub version: String,
+    /// 是否获取最新预览版（仅对 GitHub 平台生效）
+    /// - `false`（默认）：最新正式版（`/releases/latest`，排除 prerelease）
+    /// - `true`：最新发布版（`/releases`，包含 prerelease）
+    #[serde(default)]
+    pub preview: bool,
 }
 
 /// 总的配置文件结构

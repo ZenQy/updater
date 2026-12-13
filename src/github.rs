@@ -32,12 +32,13 @@ pub async fn check_updates(client: &Client, apps: &[crate::config::App]) -> Vec<
         let client = client.clone();
         let name = app.name.clone();
         let current_version = app.version.clone();
+        let use_preview = app.preview;
         // 获取信号量许可（最多 MAX_CONCURRENT_REQUESTS 个并发）
         let permit = semaphore.clone().acquire_owned().await.unwrap();
 
         let handle = tokio::spawn(async move {
             let _permit = permit; // 保持信号量计数在闭包中有效
-            match get_latest_version(&client, &name).await {
+            match get_latest_version(&client, &name, use_preview).await {
                 Ok(new_version) => {
                     if new_version != current_version {
                         info!(
@@ -77,31 +78,54 @@ pub async fn check_updates(client: &Client, apps: &[crate::config::App]) -> Vec<
 
 /// 获取指定 GitHub 仓库的最新 release 版本号
 ///
-/// 调用 `GET /repos/{owner}/{repo}/releases/latest` API。
-/// 使用 [`ClientBuilder`] 添加超时控制，防止长时间阻塞。
+/// 根据 `use_preview` 选择 API：
+/// - `false`（默认）：`GET /repos/{owner}/{repo}/releases/latest`，最新正式版（排除 prerelease）
+/// - `true`：`GET /repos/{owner}/{repo}/releases?per_page=1`，最新发布版（包含 prerelease，取数组第一项）
 ///
 /// # 参数
 /// - `client`: 复用的 HTTP 客户端
 /// - `app_name`: 仓库全名，格式为 `owner/repo`
+/// - `use_preview`: 是否获取最新预览版（含 prerelease）
 ///
 /// # 返回
 /// 最新版本标签名（如 `v1.2.3`）
 async fn get_latest_version(
     client: &Client,
     app_name: &str,
+    use_preview: bool,
 ) -> Result<String, Box<dyn std::error::Error>> {
     let _timer = Instant::now();
 
-    let body: GithubRelease = client
-        .get(format!(
-            "https://api.github.com/repos/{}/releases/latest",
-            app_name
-        ))
-        .header("user-agent", USER_AGENT)
-        .send()
-        .await?
-        .error_for_status()?
-        .json()
-        .await?;
-    Ok(body.tag_name)
+    if use_preview {
+        // 最新发布版（含 prerelease）：releases 数组按发布时间倒序，取第一项
+        let body: Vec<GithubRelease> = client
+            .get(format!(
+                "https://api.github.com/repos/{}/releases?per_page=1",
+                app_name
+            ))
+            .header("user-agent", USER_AGENT)
+            .send()
+            .await?
+            .error_for_status()?
+            .json()
+            .await?;
+
+        body.first()
+            .map(|r| r.tag_name.clone())
+            .ok_or_else(|| "仓库没有任何 release".into())
+    } else {
+        // 最新正式版（排除 prerelease）
+        let body: GithubRelease = client
+            .get(format!(
+                "https://api.github.com/repos/{}/releases/latest",
+                app_name
+            ))
+            .header("user-agent", USER_AGENT)
+            .send()
+            .await?
+            .error_for_status()?
+            .json()
+            .await?;
+        Ok(body.tag_name)
+    }
 }
