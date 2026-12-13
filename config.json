@@ -2,92 +2,112 @@
   "github": [
     {
       "name": "gkd-kit/gkd",
-      "version": "v1.13.2"
+      "version": "v1.13.2",
+      "preview": false
     },
     {
       "name": "resurrectdev1/Grove",
-      "version": "v0.8.4"
+      "version": "v0.8.4",
+      "preview": false
     },
     {
       "name": "breezy-weather/breezy-weather",
-      "version": "v6.2.2"
+      "version": "v6.2.2",
+      "preview": false
     },
     {
       "name": "XayahSuSuSu/Android-DataBackup",
-      "version": "2.0.12"
+      "version": "2.0.12",
+      "preview": false
     },
     {
       "name": "bmax121/APatch",
-      "version": "11307"
+      "version": "11307",
+      "preview": false
     },
     {
       "name": "HapeLee/legado-with-MD3",
-      "version": "3.26.34"
+      "version": "3.26.34",
+      "preview": false
     },
     {
       "name": "aistra0528/Hail",
-      "version": "v1.11.0"
+      "version": "v1.11.0",
+      "preview": false
     },
     {
       "name": "ankidroid/Anki-Android",
-      "version": "v2.25.3"
+      "version": "v2.25.3",
+      "preview": false
     },
     {
       "name": "bitwarden/android",
-      "version": "v2026.12.0-bwpm"
+      "version": "v2026.12.0-bwpm",
+      "preview": false
     },
     {
       "name": "SagerNet/sing-box",
-      "preview": true,
-      "version": "v1.14.9"
+      "version": "v1.15.0-beta.1",
+      "preview": true
     },
     {
       "name": "June6699/dart_simple_live",
-      "version": "v1.13.4"
+      "version": "v1.13.4",
+      "preview": false
     }
   ],
   "liteapks": [
     {
       "name": "hiedu-calculator-pro-309007",
-      "version": "v1.8.4"
+      "version": "v1.8.4",
+      "preview": false
     },
     {
       "name": "foldersync-pro-32296",
-      "version": "v4.17.0"
+      "version": "v4.17.0",
+      "preview": false
     },
     {
       "name": "audiolab-3711",
-      "version": "v1.3.33"
+      "version": "v1.3.33",
+      "preview": false
     },
     {
       "name": "camscanner-320",
-      "version": "v7.29.6.2611250000"
+      "version": "v7.29.6.2611250000",
+      "preview": false
     },
     {
       "name": "telegram-810",
-      "version": "v13.4.6"
+      "version": "v13.4.6",
+      "preview": false
     },
     {
       "name": "mt-manager-2135",
-      "version": "v2.26.12"
+      "version": "v2.26.12",
+      "preview": false
     },
     {
       "name": "daremote-690973",
-      "version": "v5.17.1"
+      "version": "v5.17.1",
+      "preview": false
     },
     {
       "name": "mark-camera-827929",
-      "version": "v4.6.5"
+      "version": "v4.6.5",
+      "preview": false
     },
     {
       "name": "xbrowser-11458",
-      "version": "v5.7.0"
+      "version": "v5.7.0",
+      "preview": false
     }
   ],
   "fdroid": [
     {
       "name": "nodomain.freeyourgadget.gadgetbridge",
-      "version": "257"
+      "version": "257",
+      "preview": false
     }
   ]
 }
