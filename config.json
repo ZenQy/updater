@@ -12,7 +12,7 @@
     },
     {
       "name": "breezy-weather/breezy-weather",
-      "version": "v6.2.2",
+      "version": "v6.2.3",
       "preview": false
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "name": "SagerNet/sing-box",
-      "version": "v1.15.0-beta.1",
+      "version": "v1.15.0-beta.2",
       "preview": true
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "name": "camscanner-320",
-      "version": "v7.29.6.2611250000",
+      "version": "v7.31.0.2612020000",
       "preview": false
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "name": "daremote-690973",
-      "version": "v5.17.1",
+      "version": "v5.17.2",
       "preview": false
     },
     {
