@@ -1,61 +1,5 @@
 {
-  "github": [
-    {
-      "name": "gkd-kit/gkd",
-      "version": "v1.13.2",
-      "preview": false
-    },
-    {
-      "name": "resurrectdev1/Grove",
-      "version": "v0.8.4",
-      "preview": false
-    },
-    {
-      "name": "breezy-weather/breezy-weather",
-      "version": "v6.2.3",
-      "preview": false
-    },
-    {
-      "name": "XayahSuSuSu/Android-DataBackup",
-      "version": "2.0.12",
-      "preview": false
-    },
-    {
-      "name": "bmax121/APatch",
-      "version": "11307",
-      "preview": false
-    },
-    {
-      "name": "HapeLee/legado-with-MD3",
-      "version": "3.26.34",
-      "preview": false
-    },
-    {
-      "name": "aistra0528/Hail",
-      "version": "v1.11.0",
-      "preview": false
-    },
-    {
-      "name": "ankidroid/Anki-Android",
-      "version": "v2.25.3",
-      "preview": false
-    },
-    {
-      "name": "bitwarden/android",
-      "version": "v2026.12.0-bwpm",
-      "preview": false
-    },
-    {
-      "name": "SagerNet/sing-box",
-      "version": "v1.15.0-beta.2",
-      "preview": true
-    },
-    {
-      "name": "June6699/dart_simple_live",
-      "version": "v1.13.4",
-      "preview": false
-    }
-  ],
+  "github": [],
   "liteapks": [
     {
       "name": "hiedu-calculator-pro-309007",
@@ -74,7 +18,7 @@
     },
     {
       "name": "camscanner-320",
-      "version": "v7.31.0.2612020000",
+      "version": "v7.31.5.2612090000",
       "preview": false
     },
     {
@@ -84,7 +28,7 @@
     },
     {
       "name": "mt-manager-2135",
-      "version": "v2.26.12",
+      "version": "v2.26.13",
       "preview": false
     },
     {
@@ -99,7 +43,7 @@
     },
     {
       "name": "xbrowser-11458",
-      "version": "v5.7.0",
+      "version": "v5.7.1",
       "preview": false
     }
   ],
