@@ -18,22 +18,22 @@
     },
     {
       "name": "camscanner-320",
-      "version": "v7.31.5.2612090000",
+      "version": "v7.32.0.2612160000",
       "preview": false
     },
     {
       "name": "telegram-810",
-      "version": "v13.4.6",
+      "version": "v13.5.0",
       "preview": false
     },
     {
       "name": "mt-manager-2135",
-      "version": "v2.26.13",
+      "version": "v2.26.14",
       "preview": false
     },
     {
       "name": "daremote-690973",
-      "version": "v5.17.2",
+      "version": "v5.17.4",
       "preview": false
     },
     {
@@ -50,7 +50,7 @@
   "fdroid": [
     {
       "name": "nodomain.freeyourgadget.gadgetbridge",
-      "version": "257",
+      "version": "258",
       "preview": false
     }
   ]
